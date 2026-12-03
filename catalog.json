@@ -7,6 +7,13 @@
       "version": "0.7.1",
       "api_version": 1,
       "sha256": "b236ca46342c36c85a96a2f12a02bdfca47a5745a22a2cea871cbec7f93a3196"
+    },
+    {
+      "id": "web-novel-search",
+      "name": "웹소설 검색",
+      "version": "0.7.2",
+      "api_version": 1,
+      "sha256": "0525fcdd765a1b4c4cc0d08ebae19511672baba9d8dffa5fdc2e8703638baaba"
     }
   ]
 }
