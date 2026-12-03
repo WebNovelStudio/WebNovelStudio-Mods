@@ -1,4 +1,12 @@
 {
   "schema": 1,
-  "mods": []
+  "mods": [
+    {
+      "id": "web-novel-search",
+      "name": "웹소설 검색",
+      "version": "0.7.1",
+      "api_version": 1,
+      "sha256": "b236ca46342c36c85a96a2f12a02bdfca47a5745a22a2cea871cbec7f93a3196"
+    }
+  ]
 }
