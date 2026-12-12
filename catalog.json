@@ -44,13 +44,6 @@
       "sha256": "fad7566b35498ef598cde5f2c695aea5a7b15ef12ec561aced19a73f4e013efb"
     },
     {
-      "id": "web-novel-search",
-      "name": "웹소설 검색",
-      "version": "0.7.9",
-      "api_version": 2,
-      "sha256": "2f2e338159536fb6b7f1d21fc507ff99e7c67050389af99d1a678b0d7dcf7748"
-    },
-    {
       "id": "edition-audit",
       "name": "중복·갱신본 정리",
       "version": "0.5.1",
