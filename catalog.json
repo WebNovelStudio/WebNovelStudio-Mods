@@ -70,6 +70,34 @@
       "version": "0.7.9",
       "api_version": 2,
       "sha256": "783474be2f2c9d52f727fa2d4e17197548564aabe1ab575a9999edd82426c2da"
+    },
+    {
+      "id": "magic-cleanup-batch",
+      "name": "마법의 글 정리 · 폴더 일괄",
+      "version": "0.8.2",
+      "api_version": 2,
+      "sha256": "937ad20fc78962f444a2d1e7fe4d5d76540706b55726eceee4fa27499d59177d"
+    },
+    {
+      "id": "edition-audit",
+      "name": "중복·갱신본 정리",
+      "version": "0.5.2",
+      "api_version": 2,
+      "sha256": "a1c3c87398625df8742603132b11ae5ad4a3d3d6de6e167a1f89cc4153ea61b9"
+    },
+    {
+      "id": "genre-audit",
+      "name": "장르·패러디 정리",
+      "version": "0.5.3",
+      "api_version": 2,
+      "sha256": "3244b32ae72418d727216f8676f25b2cbacdafa172710e755b8226102e615e2c"
+    },
+    {
+      "id": "web-novel-search",
+      "name": "웹소설 검색",
+      "version": "0.8.2",
+      "api_version": 2,
+      "sha256": "794d4a55d6921e05d5e8ddad75dcd3f66fde262b9e54442ef3d2fb696ee859cd"
     }
   ]
 }
