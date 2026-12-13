@@ -98,6 +98,13 @@
       "version": "0.8.2",
       "api_version": 2,
       "sha256": "794d4a55d6921e05d5e8ddad75dcd3f66fde262b9e54442ef3d2fb696ee859cd"
+    },
+    {
+      "id": "edition-audit",
+      "name": "중복·갱신본 정리",
+      "version": "0.5.3",
+      "api_version": 2,
+      "sha256": "51472f46247bfede87e814cdbdecf45519f80399aac16ffa2bc980e3e6fa2ff7"
     }
   ]
 }
