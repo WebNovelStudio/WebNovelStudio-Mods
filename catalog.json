@@ -175,6 +175,13 @@
       "version": "0.8.3",
       "api_version": 2,
       "sha256": "d7ec95f5a1e53471bf8f9658241dd0e8df13af73032f512d61667d98fefe1dff"
+    },
+    {
+      "id": "genre-audit",
+      "name": "장르·패러디 정리",
+      "version": "0.5.4",
+      "api_version": 2,
+      "sha256": "e7f57f5407a0c95f7484bbf51f1661a3430c9a20b7af1cf2b2ecc361d3e3a612"
     }
   ]
 }
