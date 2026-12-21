@@ -182,6 +182,20 @@
       "version": "0.5.4",
       "api_version": 2,
       "sha256": "e7f57f5407a0c95f7484bbf51f1661a3430c9a20b7af1cf2b2ecc361d3e3a612"
+    },
+    {
+      "id": "web-novel-search",
+      "name": "웹소설 검색",
+      "version": "0.8.7",
+      "api_version": 2,
+      "sha256": "621a920f1882dad80ed13ea9447e9202692647efea189e13b6a84f36f3e61950"
+    },
+    {
+      "id": "genre-audit",
+      "name": "장르·패러디 정리",
+      "version": "0.5.5",
+      "api_version": 2,
+      "sha256": "937f3a4d96e6cb415873906c2d68fb3867386b4dd0e8c77381da84ec598be0b1"
     }
   ]
 }
